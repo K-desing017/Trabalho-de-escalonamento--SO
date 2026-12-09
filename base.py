@@ -136,7 +136,8 @@ def main():
             Round_Robin(
                 tempo_execucao,
                 tempo_espera,
-                tempo_restante
+                tempo_restante,
+                tempo_chegada
             )
 
         # Mostra novamente os processos.
